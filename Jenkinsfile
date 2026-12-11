@@ -2,10 +2,9 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_USER = 'shilnaraj'
-        IMAGE_NAME = 'jenkins-k8s-demo'
-    }
-
+    DOCKER_USER = 'shilnaraj'
+    IMAGE_NAME = 'jenkins-k8s-demo'
+}
     stages {
         stage('Build Docker Image') {
             steps {
